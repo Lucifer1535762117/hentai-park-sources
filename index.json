@@ -1,0 +1,66 @@
+{
+  "name": "自用站点插件仓库",
+  "apiVersion": 2,
+  "sources": [
+    {
+      "key": "nvpusa",
+      "name": "女菩萨",
+      "version": "0.1.0",
+      "minAppVersion": "0.13.6",
+      "description": "X 博主精选画廊，支持热门排行、粉丝榜与全站搜索",
+      "file": "sources/nvpusa.js",
+      "sha256": "055122d6cf50b514681bb7758de1226f51768ef8b997cd9a680b1ed113edb0de",
+      "apiVersion": 2
+    },
+    {
+      "key": "x134",
+      "name": "134X",
+      "version": "0.1.0",
+      "minAppVersion": "0.13.6",
+      "description": "推特成人长视频聚合，支持热门、精选、搜索与多清晰度原生播放",
+      "file": "sources/x134.js",
+      "sha256": "e19aedebc5546c416ad836242f2a26e29b9edd6dea05f1caa2e3f678193596bc",
+      "apiVersion": 2
+    },
+    {
+      "key": "coserslove",
+      "name": "Cosers爱",
+      "version": "0.1.0",
+      "minAppVersion": "0.13.6",
+      "description": "二次元 Cosplay 高清图集，支持分类、搜索与整套阅读（详情页如遇盾请点确认）",
+      "file": "sources/coserslove.js",
+      "sha256": "3b32f51a8cddbf4d8983d2007cb148c9abb9ef75fe065c938aa45ee3e033fc16",
+      "apiVersion": 2
+    },
+    {
+      "key": "sexbjcam",
+      "name": "SexBJCam",
+      "version": "0.1.0",
+      "minAppVersion": "0.13.6",
+      "description": "韩国与亚洲主播录播，支持最新、热门、分类、搜索与原生 HLS 播放",
+      "file": "sources/sexbjcam.js",
+      "sha256": "90be1b1027c538a2b4715958311c42e9b769742fd63983676ea0bd2fa7fc7f2a",
+      "apiVersion": 2
+    },
+    {
+      "key": "badnews",
+      "name": "Bad.news",
+      "version": "0.1.0",
+      "minAppVersion": "0.13.6",
+      "description": "成人视频与推特视频精选，支持热门、最新、长视频、搜索与原生播放",
+      "file": "sources/badnews.js",
+      "sha256": "5746105752064a6c3bd8098387afddbf5b34339f8390fb0af5068928cc29b6dd",
+      "apiVersion": 2
+    },
+    {
+      "key": "heiliao_jnvglmyp",
+      "name": "黑料网 (jnvglmyp)",
+      "version": "0.1.0",
+      "minAppVersion": "0.13.6",
+      "description": "黑料网 jnvglmyp.cc 独立镜像线路，支持分类、标签、搜索、加密图解码与视频",
+      "file": "sources/heiliao_jnvglmyp.js",
+      "sha256": "15200f88f0827e5e7d3f4b157fab2692b72f719787b223bf3ddc8ed48faba8da",
+      "apiVersion": 2
+    }
+  ]
+}
